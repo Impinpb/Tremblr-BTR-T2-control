@@ -1,0 +1,12 @@
+Filetype: Flipper SubRem Map file
+Version: 1
+UP: /ext/subghz/Speed+.sub
+DOWN: /ext/subghz/Speed-.sub
+LEFT: /ext/subghz/Suc-.sub
+RIGHT: /ext/subghz/Suc+.sub
+OK: /ext/subghz/On.sub
+ULABEL: 
+DLABEL: 
+LLABEL: 
+RLABEL: 
+OKLABEL: 
